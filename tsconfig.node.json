@@ -1,0 +1,21 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "lib": ["ES2023"],
+    "module": "CommonJS",
+    "skipLibCheck": true,
+
+    /* Node mode */
+    "moduleResolution": "node",
+    "noEmit": true,
+    "allowJs": true,
+
+    /* Linting */
+    "strict": true,
+    "noUnusedLocals": false,
+    "noUnusedParameters": false,
+    "noFallthroughCasesInSwitch": true
+  },
+  "files": ["vite.config.cjs", "electron.cjs", "preload.cjs"],
+  "include": ["vite.config.cjs", "electron.cjs", "preload.cjs", "**/*"]
+}
